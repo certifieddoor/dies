@@ -10,6 +10,10 @@ This was my first renpy visual novel, made for [Storyboard](https://storyboard.h
 # how to play
 This game can be played on the web! click the itch.io link to get started.
 
+# screenshots
+![main character stares at camera! happy new year!](screenshot1.png)
+![main character clings onto a swinging ball, with lots of action options present](screenshot2.png)
+
 # special thanks
 * my friends, for allowing me to insert them
 * Storyboard for motivating me to make this!
